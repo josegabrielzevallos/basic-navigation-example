@@ -1,1 +1,1 @@
-# basic-navigation-example
+Example of basic web site navigation
